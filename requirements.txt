@@ -1,0 +1,14 @@
+mcp>=1,<2
+langchain>=1,<2
+langgraph>=1,<2
+langchain-mcp-adapters
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+langchain-text-splitters
+langchain-google-genai
+langchain-groq
+tavily-python
+pandas
+scikit-learn
+python-dotenv
